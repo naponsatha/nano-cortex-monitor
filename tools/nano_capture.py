@@ -121,7 +121,7 @@ def main():
                     logf.write(time.strftime('%H:%M:%S ') + ' '.join(f'{x:02X}' for x in b) + '\n')
                     logf.flush()
                 if line and (args.raw or line != last):
-                    print(time.strftime('%H:%M:%S'), line)
+                    print(time.strftime('%H:%M:%S'), line, flush=True)
                     last = line
             else:
                 time.sleep(0.002)
